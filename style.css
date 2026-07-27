@@ -1,0 +1,336 @@
+* {
+box-sizing: border-box;
+}
+
+
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+    background: #faf7f2;
+    color: #333;
+
+    margin: 0;
+    padding: 15px;
+
+}
+
+
+h1 {
+
+    text-align: center;
+    color: #8b5e3c;
+    font-size: 28px;
+    margin-bottom: 25px;
+
+}
+
+
+h2 {
+
+    color: #8b5e3c;
+    margin-top: 0;
+
+}
+
+
+/* Karty */
+
+.card {
+
+    background: white;
+    border-radius: 15px;
+
+    padding: 20px;
+
+    margin-bottom: 20px;
+
+    box-shadow:
+    0 3px 10px rgba(0,0,0,0.08);
+
+}
+
+
+
+/* Formularze */
+
+input,
+button,
+select {
+
+    width: 100%;
+
+    padding: 14px;
+
+    margin-top: 10px;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+}
+
+
+
+input,
+select {
+
+    border: 1px solid #ccc;
+
+    background:white;
+
+}
+
+
+
+button {
+
+    background:#8b5e3c;
+
+    color:white;
+
+    border:none;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+}
+
+
+
+button:hover {
+
+    background:#6d472c;
+
+}
+
+
+
+/* Osoby przy dodawaniu */
+
+.person-input {
+
+    background:#f5f1eb;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    margin-top:10px;
+
+}
+
+
+.child-box {
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin-top:10px;
+
+}
+
+
+.child-box input {
+
+    width:auto;
+
+}
+
+
+
+/* Lista zaproszeń */
+
+.invite {
+
+    background:#fff;
+
+    border-left:5px solid #8b5e3c;
+
+    padding:15px;
+
+    margin-top:15px;
+
+    border-radius:10px;
+
+}
+
+
+
+.guest {
+
+    background:#f8f8f8;
+
+    padding:12px;
+
+    margin-top:8px;
+
+    border-radius:8px;
+
+}
+
+
+
+/* Statusy */
+
+.confirmed {
+
+    background:#d4edda;
+
+}
+
+
+.waiting {
+
+    background:#fff3cd;
+
+}
+
+
+.declined {
+
+    background:#f8d7da;
+
+}
+
+
+
+/* Przyciski w kartach */
+
+.small-btn {
+
+    margin-top:8px;
+
+    padding:10px;
+
+}
+
+
+
+.delete {
+
+    background:#b02a37;
+
+}
+
+
+
+.delete:hover {
+
+    background:#7d1d26;
+
+}
+
+
+
+.danger {
+
+    background:#b02a37;
+
+}
+
+
+
+/* Podsumowanie */
+
+.summary {
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:10px;
+
+}
+
+
+
+.summary div {
+
+    background:#faf7f2;
+
+    padding:15px;
+
+    text-align:center;
+
+    border-radius:10px;
+
+}
+
+
+
+.summary strong {
+
+    display:block;
+
+    font-size:25px;
+
+    color:#8b5e3c;
+
+    margin-top:5px;
+
+}
+
+
+
+/* Plik kopii */
+
+.file {
+
+    display:block;
+
+    background:#8b5e3c;
+
+    color:white;
+
+    text-align:center;
+
+    padding:14px;
+
+    margin-top:10px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}
+
+
+
+.file input {
+
+    display:none;
+
+}
+
+
+
+/* Telefon */
+
+@media(max-width:500px){
+
+
+    body {
+
+        padding:10px;
+
+    }
+
+
+    h1 {
+
+        font-size:24px;
+
+    }
+
+
+    .summary {
+
+        grid-template-columns:1fr 1fr;
+
+    }
+
+}

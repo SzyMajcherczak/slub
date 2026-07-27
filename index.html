@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>💍 Lista Gości Weselnych</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="manifest" href="manifest.json">
+
+</head>
+
+<body>
+
+<h1>💍 Lista Gości Weselnych</h1>
+
+
+<section class="card">
+
+<h2>Dodaj zaproszenie</h2>
+
+<label>Nazwa zaproszenia</label>
+
+<input
+id="inviteName"
+placeholder="np. Rodzina Kowalskich">
+
+
+<label>Liczba osób</label>
+
+<input
+id="guestCount"
+type="number"
+value="1"
+min="1">
+
+
+<button onclick="createGuestFields()">
+Utwórz osoby
+</button>
+
+
+<div id="guestFields"></div>
+
+
+<button onclick="saveInvite()">
+💾 Zapisz zaproszenie
+</button>
+
+</section>
+
+
+
+<section class="card">
+
+<h2>Lista gości</h2>
+
+
+<input
+id="search"
+placeholder="🔎 Szukaj gościa"
+oninput="searchGuests()">
+
+
+<div id="guestList"></div>
+
+
+</section>
+
+
+
+<section class="card">
+
+<h2>Podsumowanie</h2>
+
+
+<div class="summary">
+
+<div>
+Zaproszenia
+<strong id="sumInvites">0</strong>
+</div>
+
+<div>
+Osoby
+<strong id="sumGuests">0</strong>
+</div>
+
+<div>
+✅ Potwierdzeni
+<strong id="sumConfirmed">0</strong>
+</div>
+
+<div>
+⏳ Oczekuje
+<strong id="sumWaiting">0</strong>
+</div>
+
+<div>
+❌ Odmowy
+<strong id="sumDeclined">0</strong>
+</div>
+
+<div>
+👶 Dzieci
+<strong id="sumChildren">0</strong>
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+<section class="card backup">
+
+<h2>Kopia zapasowa</h2>
+
+
+<button onclick="backupData()">
+💾 Zapisz kopię
+</button>
+
+
+<label class="file">
+
+📂 Wczytaj kopię
+
+<input
+type="file"
+id="restoreFile"
+accept=".json"
+onchange="restoreData(event)">
+
+</label>
+
+
+<button class="danger" onclick="clearAll()">
+🗑 Usuń wszystkie dane
+</button>
+
+
+</section>
+
+
+
+<script src="script.js"></script>
+
+
+<script>
+
+if("serviceWorker" in navigator){
+
+navigator.serviceWorker.register("service-worker.js");
+
+}
+
+</script>
+
+
+</body>
+
+</html>
